@@ -1,0 +1,204 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#111827;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+.navbar h2{
+    color:#ff004f;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:18px;
+}
+
+.navbar a:hover{
+    color:#ff004f;
+}
+
+/* HOME */
+
+.home-content{
+    margin-top:180px;
+}
+
+.home-content h1{
+    font-size:60px;
+}
+
+.home-content p{
+    font-size:22px;
+    color:#cbd5e1;
+}
+
+/* BUTTON */
+
+button{
+    padding:15px 30px;
+    font-size:18px;
+    background:#ff004f;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* LOGIN & REGISTER */
+
+.login-box{
+    width:320px;
+    margin:auto;
+    margin-top:120px;
+    background:white;
+    color:black;
+    padding:35px;
+    border-radius:15px;
+}
+
+input{
+    width:90%;
+    padding:12px;
+    font-size:16px;
+    border-radius:8px;
+    border:1px solid gray;
+}
+
+/* MOVIES */
+
+.movie-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.movie-card{
+    background:white;
+    color:black;
+    width:250px;
+    padding:20px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.movie-card:hover{
+    transform:translateY(-10px);
+}
+
+.movie-card img{
+    width:100%;
+    height:320px;
+    border-radius:10px;
+}
+
+/* SEATS */
+
+.seat-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+}
+.seat-row{
+    display:flex;
+    gap:15px;
+}
+
+.seat{
+    width:55px;
+    height:55px;
+    background:green;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.selected{
+    background:red;
+}
+
+/* CONFIRMATION */
+
+.confirm-box{
+    background:white;
+    color:black;
+    width:400px;
+    margin:auto;
+    margin-top:180px;
+    padding:40px;
+    border-radius:15px;
+}
+
+#search{
+    width:300px;
+    padding:12px;
+    border-radius:10px;
+    border:none;
+    font-size:16px;
+    margin-top:20px;
+}
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .home-content h1{
+        font-size:35px;
+    }
+
+    .movie-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .seat-container{
+        flex-wrap:wrap;
+    }
+
+    .confirm-box{
+        width:80%;
+    }
+
+    .login-box{
+        width:80%;
+    }
+
+}
+.seat-row{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+}
